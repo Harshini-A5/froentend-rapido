@@ -1,0 +1,36 @@
+.card img{
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px 20px 0px 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+    filter: drop-shadow(0 6px 12px rgba(0,0,0,0.15));
+    color:blue;
+
+}
+/* .btn-success{
+    border-radius:30px;
+    border-botton-right-radius:0pb;
+} */
+ .section4{
+    background-color:rgb(30,75,130);
+ }
+ .section4content{
+    color:white;
+ }
+ .section4content h1{
+    font-size:50px;
+ }
+ .sectioncontent p{
+    font-size:33px;
+    margin-top:50px;
+    line-height:35px;
+ }
+ .section5{
+   margin-left:100px;
+ }
+ .section6{
+   display:flex;
+   gap:20px;
+ }
+ 
